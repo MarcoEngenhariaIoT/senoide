@@ -1,0 +1,2 @@
+python senoide.py
+pause
